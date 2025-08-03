@@ -1,0 +1,36 @@
+# Ignore compiled object files
+*.o
+
+main2.c
+
+# Ignore executable files
+*.exe
+a.out
+
+# Ignore editor-specific temporary files
+*~
+*.swp
+.DS_Store # macOS specific
+
+# Ignore build directories
+build/
+bin/
+obj/
+
+# Ignore dependency management artifacts (if used)
+# e.g., for Conan, if applicable
+.conan/
+conanbuildinfo.cmake
+
+# Ignore IDE specific files (e.g., Visual Studio, VS Code)
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.user
+*.suo
+*.ncb
+*.aps
+*.pdb
+*.ilk
+*.ipch
